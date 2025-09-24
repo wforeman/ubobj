@@ -124,6 +124,7 @@ namespace blipobj {
     int     BlipID          = -9;
     int     EdepID          = -9;
     si_t    HitIDs;
+    vint_t  TrkIDs;
     si_t    Wires;
     si_t    Chans;
     si_t    G4IDs;
@@ -152,6 +153,8 @@ namespace blipobj {
     int       ProxTrkID       = -9;         // ID of closest track
     bool      inCylinder      = false;      // Is it in a cone/cylinder region? 
     int       TouchTrkID      = -9;         // Track ID of track that is touched
+    int       TrkID           = -9;         // Track ID of track the blip shares hits with
+    float     TrkIDFrac       = -9;         //    fraction of blip's hits shared w/track
 
     // Plane/cluster-specific information
     blipobj::HitClust clusters[kNplanes];
